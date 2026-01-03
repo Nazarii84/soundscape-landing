@@ -1,0 +1,15 @@
+.smart-banner-img {
+  overflow: hidden;
+
+  aspect-ratio: 21 / 9;
+  width: 100vw;
+  margin-bottom: 0;
+  margin-inline: calc(-50vw + 50%);
+}
+
+.smart-banner-img__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
